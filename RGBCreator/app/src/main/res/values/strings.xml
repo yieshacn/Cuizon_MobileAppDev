@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">RGB Creator</string>
+
+    <string name="title_create_rgb">Create an RGB Color</string>
+    <string name="desc_rgb">Add two hexadecimal characters between 0–9 and A–F for each channel</string>
+    <string name="hint_red">Red Channel</string>
+    <string name="hint_green">Green Channel</string>
+    <string name="hint_blue">Blue Channel</string>
+    <string name="btn_create_rgb">CREATE RGB COLOR</string>
+    <string name="label_color_panel">Created color display panel</string>
+</resources>
